@@ -1,1 +1,3 @@
-Welcome to the starrtc-windows-demo wiki!
+v1.2.9   2019/05/27
+---
+- 1 	sdk目录结构调整。
