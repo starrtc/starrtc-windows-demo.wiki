@@ -1,17 +1,17 @@
-* ### userId:用户id，不写会自动生成
-* ### appId:预留，填写默认参数即可
-* ### msgServiceIP:消息服务器IP地址
-* ### msgServicePort:消息服务器端口号
-* ### chatServiceIP:聊天室服务器IP地址
-* ### chatServicePort:聊天室服务器端口号
-* ### uploadServiceIP:LiveSrc服务器地址
-* ### uploadServicePort:LiveSrc服务器端口号
-* ### downloadServiceIP:LiveVdn服务器地址
-* ### downloadServicePort:LiveVdn服务器端口号
-* ### voipServiceIP:VOIP服务器地址
-* ### voipServicePort:VOIP服务器端口号
-* ### cropType:裁剪类型，希望将图片裁剪的尺寸类型
-**cropType值说明：**
+* userId:用户id，不写会自动生成
+* appId:预留，填写默认参数即可
+* msgServiceIP:消息服务器IP地址
+* msgServicePort:消息服务器端口号
+* chatServiceIP:聊天室服务器IP地址
+* chatServicePort:聊天室服务器端口号
+* uploadServiceIP:LiveSrc服务器地址
+* uploadServicePort:LiveSrc服务器端口号
+* downloadServiceIP:LiveVdn服务器地址
+* downloadServicePort:LiveVdn服务器端口号
+* voipServiceIP:VOIP服务器地址
+* voipServicePort:VOIP服务器端口号
+* cropType:裁剪类型，希望将图片裁剪的尺寸类型
+cropType值说明：
 * 0：大图176_320，小图无
 * 1：大图176_320，小图88_160
 * 2：大图240_320，小图无
