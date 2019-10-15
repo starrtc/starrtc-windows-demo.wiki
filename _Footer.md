@@ -74,8 +74,6 @@
 
         23：大图1080_1920，小图540_960
 
-        24：预留	VIDEO_CROP_CONFIG_BIG_NOCROP_SMALL_NONE
-
 * rate:视频码率
 
 * VoipP2P:voip p2p模式，打开后，一对一视频时，p2p与服务器中转会自动的无缝切换。默认为服务器中转。
