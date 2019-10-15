@@ -1,16 +1,16 @@
 * ### userId:用户id，不写会自动生成
-* appId:预留，填写默认参数即可
-* msgServiceIP:消息服务器IP地址
-* msgServicePort:消息服务器端口号
-* chatServiceIP:聊天室服务器IP地址
-* chatServicePort:聊天室服务器端口号
-* uploadServiceIP:LiveSrc服务器地址
-* uploadServicePort:LiveSrc服务器端口号
-* downloadServiceIP:LiveVdn服务器地址
-* downloadServicePort:LiveVdn服务器端口号
-* voipServiceIP:VOIP服务器地址
-* voipServicePort:VOIP服务器端口号
-* cropType:裁剪类型，希望将图片裁剪的尺寸类型
+* ### appId:预留，填写默认参数即可
+* ### msgServiceIP:消息服务器IP地址
+* ### msgServicePort:消息服务器端口号
+* ### chatServiceIP:聊天室服务器IP地址
+* ### chatServicePort:聊天室服务器端口号
+* ### uploadServiceIP:LiveSrc服务器地址
+* ### uploadServicePort:LiveSrc服务器端口号
+* ### downloadServiceIP:LiveVdn服务器地址
+* ### downloadServicePort:LiveVdn服务器端口号
+* ### voipServiceIP:VOIP服务器地址
+* ### voipServicePort:VOIP服务器端口号
+* ### cropType:裁剪类型，希望将图片裁剪的尺寸类型
 **cropType值说明：**
 0：大图176_320，小图无
 1：大图176_320，小图88_160
@@ -37,6 +37,6 @@
 22：大图1080_1920，小图270_480
 23：大图1080_1920，小图540_960
 24：预留	VIDEO_CROP_CONFIG_BIG_NOCROP_SMALL_NONE
-* rate:视频码率
-* VoipP2P:voip p2p模式，打开后，一对一视频时，p2p与服务器中转会自动的无缝切换。默认为服务器中转。
-* AEventCenterEnable:后台是否开启了aecURL，1为开启，0为未开启
+* ### rate:视频码率
+* ### VoipP2P:voip p2p模式，打开后，一对一视频时，p2p与服务器中转会自动的无缝切换。默认为服务器中转。
+* ### AEventCenterEnable:后台是否开启了aecURL，1为开启，0为未开启
